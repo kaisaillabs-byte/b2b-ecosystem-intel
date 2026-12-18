@@ -1,26 +1,26 @@
 display_name,publisher_display_name,registry,installs,publisher_domain,marketplace_url
-Claude Code for VS Code,Anthropic,vscode_marketplace,32522083,https://anthropic.com,https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
-Thunder Client,Thunder Client,vscode_marketplace,7778821,https://www.thunderclient.com,https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client
-Cline,Cline,vscode_marketplace,6260108,https://cline.bot,https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
+Claude Code for VS Code,Anthropic,vscode_marketplace,32531301,https://anthropic.com,https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+Thunder Client,Thunder Client,vscode_marketplace,7779164,https://www.thunderclient.com,https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client
+Cline,Cline,vscode_marketplace,6261589,https://cline.bot,https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
 Blackbox Agent - Coding Copilot,BLACKBOXAI,vscode_marketplace,2933597,https://www.blackbox.ai,https://marketplace.visualstudio.com/items?itemName=Blackboxapp.blackboxagent
 Roo Code,Roo Code,vscode_marketplace,2120774,https://roocode.com,https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline
-Azure MCP Server,Microsoft,vscode_marketplace,1833354,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server
-Google Antigravity,Google,vscode_marketplace,1387142,https://www.google.com/,https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity
-PostgreSQL,Microsoft,vscode_marketplace,862733,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql
-"Augment: Coding Agent Built for Large, Complex Codebases",Augment Computing,vscode_marketplace,788297,https://augmentcode.com,https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment
-DevDb,Damilola Olowookere,vscode_marketplace,750077,https://damms005.dev,https://marketplace.visualstudio.com/items?itemName=damms005.devdb
-Kimi Code,moonshot-ai,vscode_marketplace,659709,https://kimi.com,https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code
-"GPT 6.3 Astra, Fable 5.2, Deepseek V4.1, Grok 4.7, Kimi k3, Gemini Neon, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, ChatGPT, Cline, Github Copilot, Codex, Cod",Sixth,vscode_marketplace,542329,https://trysixth.com,https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai
-Cline Chinese,SSYCloud,vscode_marketplace,333233,,https://marketplace.visualstudio.com/items?itemName=HybridTalentComputing.cline-chinese
-Power BI Authoring MCP Server,Microsoft,vscode_marketplace,294913,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp
-Altimate Workspaces,altimateai,vscode_marketplace,246990,https://www.altimate.ai,https://marketplace.visualstudio.com/items?itemName=altimateai.vscode-altimate-mcp-server
-"DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more",DBCode,vscode_marketplace,245589,https://dbcode.io,https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode
-Robot Developer Extensions for URDF,Ranch Hand Robotics LLC,vscode_marketplace,205567,https://ranchhandrobotics.com,https://marketplace.visualstudio.com/items?itemName=Ranch-Hand-Robotics.urdf-editor
-XSLT/XPath for Visual Studio Code,DeltaXignia,vscode_marketplace,145264,https://deltaxignia.com,https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath
-Context7 MCP Server,Upstash,vscode_marketplace,140235,https://upstash.com,https://marketplace.visualstudio.com/items?itemName=Upstash.context7-mcp
-Zoo Code,Zoo Code Organization,vscode_marketplace,134058,https://zoocode.dev,https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code
-Claude Code for VS Code,Anthropic,openvsx,71726620,,https://open-vsx.org/extension/Anthropic/claude-code
-Cline,saoudrizwan,openvsx,7650967,,https://open-vsx.org/extension/saoudrizwan/claude-dev
-Thunder Client,rangav,openvsx,3253064,,https://open-vsx.org/extension/rangav/vscode-thunder-client
-Roo Code,RooVeterinaryInc,openvsx,2078825,,https://open-vsx.org/extension/RooVeterinaryInc/roo-cline
-Nexrall Code - Agent Coding,NexrallCode,openvsx,1178415,,https://open-vsx.org/extension/NexrallCode/nexrall-code-vscode
+Azure MCP Server,Microsoft,vscode_marketplace,1833840,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=ms-azuretools.vscode-azure-mcp-server
+Google Antigravity,Google,vscode_marketplace,1389299,https://www.google.com/,https://marketplace.visualstudio.com/items?itemName=Google.google-antigravity
+PostgreSQL,Microsoft,vscode_marketplace,862896,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=ms-ossdata.vscode-pgsql
+"Augment: Coding Agent Built for Large, Complex Codebases",Augment Computing,vscode_marketplace,788317,https://augmentcode.com,https://marketplace.visualstudio.com/items?itemName=augment.vscode-augment
+DevDb,Damilola Olowookere,vscode_marketplace,750127,https://damms005.dev,https://marketplace.visualstudio.com/items?itemName=damms005.devdb
+Kimi Code,moonshot-ai,vscode_marketplace,659814,https://kimi.com,https://marketplace.visualstudio.com/items?itemName=moonshot-ai.kimi-code
+"GPT 6.3 Astra, Fable 5.2, Deepseek V4.1, Grok 4.7, Kimi k3, Gemini Neon, AI Agent, AI Copilot,and Debugger, Generative AI, Code Generator, Code Chat, Cursor, ChatGPT, Cline, Github Copilot, Codex, Cod",Sixth,vscode_marketplace,542414,https://trysixth.com,https://marketplace.visualstudio.com/items?itemName=Sixth.sixth-ai
+Cline Chinese,SSYCloud,vscode_marketplace,333309,,https://marketplace.visualstudio.com/items?itemName=HybridTalentComputing.cline-chinese
+Power BI Authoring MCP Server,Microsoft,vscode_marketplace,294982,https://microsoft.com,https://marketplace.visualstudio.com/items?itemName=analysis-services.powerbi-modeling-mcp
+Altimate Workspaces,altimateai,vscode_marketplace,247034,https://www.altimate.ai,https://marketplace.visualstudio.com/items?itemName=altimateai.vscode-altimate-mcp-server
+"DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more",DBCode,vscode_marketplace,245618,https://dbcode.io,https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode
+Robot Developer Extensions for URDF,Ranch Hand Robotics LLC,vscode_marketplace,205597,https://ranchhandrobotics.com,https://marketplace.visualstudio.com/items?itemName=Ranch-Hand-Robotics.urdf-editor
+XSLT/XPath for Visual Studio Code,DeltaXignia,vscode_marketplace,145266,https://deltaxignia.com,https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath
+Context7 MCP Server,Upstash,vscode_marketplace,140246,https://upstash.com,https://marketplace.visualstudio.com/items?itemName=Upstash.context7-mcp
+Zoo Code,Zoo Code Organization,vscode_marketplace,134125,https://zoocode.dev,https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code
+Claude Code for VS Code,Anthropic,openvsx,71767565,,https://open-vsx.org/extension/Anthropic/claude-code
+Cline,saoudrizwan,openvsx,7652986,,https://open-vsx.org/extension/saoudrizwan/claude-dev
+Thunder Client,rangav,openvsx,3253201,,https://open-vsx.org/extension/rangav/vscode-thunder-client
+Roo Code,RooVeterinaryInc,openvsx,2078929,,https://open-vsx.org/extension/RooVeterinaryInc/roo-cline
+Nexrall Code - Agent Coding,NexrallCode,openvsx,1178438,,https://open-vsx.org/extension/NexrallCode/nexrall-code-vscode
