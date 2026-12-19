@@ -1,26 +1,26 @@
 nct_id,lead_sponsor_name,phases,enrollment_count,primary_contact_email,study_url
-NCT07100106,"Genentech, Inc.","[""PHASE1"", ""PHASE2""]",285,global-roche-genentech-trials@gene.com,https://clinicaltrials.gov/study/NCT07100106
-NCT07659782,"Verastem, Inc.","[""PHASE2""]",105,VS-7375-202TrialSupport@verastem.com,https://clinicaltrials.gov/study/NCT07659782
-NCT06094010,Hoffmann-La Roche,"[""PHASE3""]",1100,global-roche-genentech-trials@gene.com,https://clinicaltrials.gov/study/NCT06094010
-NCT04973605,BeOne Medicines,"[""PHASE1"", ""PHASE2""]",246,clinicaltrials@beonemed.com,https://clinicaltrials.gov/study/NCT04973605
-NCT07116967,Bristol-Myers Squibb,"[""PHASE3""]",3040,Clinical.Trials@bms.com,https://clinicaltrials.gov/study/NCT07116967
-NCT07974525,NeuroVascular Research & Design,[],50,rharb1@jhmi.edu,https://clinicaltrials.gov/study/NCT07974525
-NCT06899126,Daiichi Sankyo,"[""PHASE3""]",686,CTRinfo_us@daiichisankyo.com,https://clinicaltrials.gov/study/NCT06899126
-NCT07349537,"Revolution Medicines, Inc.","[""PHASE1""]",694,medinfo@revmed.com,https://clinicaltrials.gov/study/NCT07349537
-NCT06617416,Akeso,"[""PHASE3""]",560,clinicaltrials@akesobio.com,https://clinicaltrials.gov/study/NCT06617416
-NCT07735546,Umoja Biopharma,"[""PHASE1""]",100,ClinicalTrials@umoja-biopharma.com,https://clinicaltrials.gov/study/NCT07735546
-NCT07493304,Regeneron Pharmaceuticals,"[""PHASE3""]",1600,clinicaltrials@regeneron.com,https://clinicaltrials.gov/study/NCT07493304
-NCT07999914,"Janssen Research & Development, LLC","[""PHASE1""]",104,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT07999914
-NCT07357597,AstraZeneca,"[""PHASE4""]",100,information.center@astrazeneca.com,https://clinicaltrials.gov/study/NCT07357597
-NCT06293898,SystImmune Inc.,"[""PHASE1""]",280,James.Castillo@systimmune.com,https://clinicaltrials.gov/study/NCT06293898
-NCT07077616,Biogenea Pharmaceuticals Ltd.,"[""EARLY_PHASE1""]",29,biogeneadrug@gmail.com,https://clinicaltrials.gov/study/NCT07077616
-NCT07962188,"MultiplexDX, s.r.o.",[],480,pavol@multiplexdx.com,https://clinicaltrials.gov/study/NCT07962188
-NCT07505771,"Immunome, Inc.","[""PHASE1""]",105,info@immunome.com,https://clinicaltrials.gov/study/NCT07505771
-NCT07619898,Therakos LLC,"[""PHASE2""]",112,Clinicaltrials@therakos.com,https://clinicaltrials.gov/study/NCT07619898
-NCT07562152,Immuneering Corporation,"[""PHASE3""]",570,clinicaltrials@immuneering.com,https://clinicaltrials.gov/study/NCT07562152
-NCT07328087,Biogenea Pharmaceuticals Ltd.,"[""EARLY_PHASE1""]",12,BIOGENEADRUG@GMAIL.COM,https://clinicaltrials.gov/study/NCT07328087
-NCT07563829,"NextPoint Therapeutics, Inc.","[""PHASE1""]",81,trials@nextpointtx.com,https://clinicaltrials.gov/study/NCT07563829
-NCT08000603,"Lepu Biopharma Co., Ltd.","[""PHASE3""]",438,nan_shao@lepubiopharma.com,https://clinicaltrials.gov/study/NCT08000603
-NCT07986290,Summit Therapeutics,"[""PHASE3""]",830,Medical.HARMONi10@SMMTTX.COM,https://clinicaltrials.gov/study/NCT07986290
-NCT07531095,Amgen,"[""PHASE1""]",160,medinfo@amgen.com,https://clinicaltrials.gov/study/NCT07531095
-NCT07144280,Pfizer,"[""PHASE3""]",680,ClinicalTrials.gov_Inquiries@pfizer.com,https://clinicaltrials.gov/study/NCT07144280
+NCT02445222,Novartis Pharmaceuticals,"[""PHASE3""]",1105,rkillen@chla.usc.edu,https://clinicaltrials.gov/study/NCT02445222
+NCT06590857,"RayzeBio, Inc.","[""PHASE1"", ""PHASE2""]",64,clinicaltrials@rayzebio.com,https://clinicaltrials.gov/study/NCT06590857
+NCT06395103,Merck Sharp & Dohme LLC,"[""PHASE1"", ""PHASE2""]",90,Trialsites@msd.com,https://clinicaltrials.gov/study/NCT06395103
+NCT07229313,Kivu Bioscience Inc.,"[""PHASE1""]",76,KIVU10701@kivubioscience.com,https://clinicaltrials.gov/study/NCT07229313
+NCT07100080,Bristol-Myers Squibb,"[""PHASE2"", ""PHASE3""]",661,Clinical.Trials@bms.com,https://clinicaltrials.gov/study/NCT07100080
+NCT05519085,Celgene,"[""PHASE3""]",810,Clinical.Trials@bms.com,https://clinicaltrials.gov/study/NCT05519085
+NCT07227207,"Tessera Therapeutics, Inc.","[""PHASE1"", ""PHASE2""]",72,clinicalinfo@tesseratx.com,https://clinicaltrials.gov/study/NCT07227207
+NCT07136285,"Newsoara HYK Biopharmaceutical (Shanghai) Co., Ltd.","[""PHASE1"", ""PHASE2""]",27,hannah.chen@newsoara.com,https://clinicaltrials.gov/study/NCT07136285
+NCT06178614,"Janssen Research & Development, LLC","[""PHASE1""]",200,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT06178614
+NCT07499362,"Merck Healthcare KGaA, Darmstadt, Germany, an affiliate of Merck KGaA, Darmstadt, Germany","[""PHASE2""]",20,service@emdgroup.com,https://clinicaltrials.gov/study/NCT07499362
+NCT04811560,"Janssen Research & Development, LLC","[""PHASE1"", ""PHASE2""]",494,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT04811560
+NCT08003970,"Beijing Likang Life Science and Tech Co., Ltd.","[""PHASE2""]",276,wangzhipeng@likanglife.com,https://clinicaltrials.gov/study/NCT08003970
+NCT03972657,Regeneron Pharmaceuticals,"[""PHASE1"", ""PHASE2""]",345,clinicaltrials@regeneron.com,https://clinicaltrials.gov/study/NCT03972657
+NCT05304481,Lukas Biomedical Inc.,"[""PHASE2""]",95,erictang@lukas-biomedical.com,https://clinicaltrials.gov/study/NCT05304481
+NCT07743541,Gilead Sciences,"[""PHASE1"", ""PHASE2""]",100,GileadClinicalTrials@gilead.com,https://clinicaltrials.gov/study/NCT07743541
+NCT06280378,"Kanglin Biotechnology (Hangzhou) Co., Ltd.","[""PHASE1"", ""PHASE2""]",41,weibin@kanglinbio.com,https://clinicaltrials.gov/study/NCT06280378
+NCT06319820,"Janssen Research & Development, LLC","[""PHASE3""]",641,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT06319820
+NCT08003853,"Chipscreen Biosciences, Ltd.","[""PHASE1""]",140,xinhwang@chipscreen.com,https://clinicaltrials.gov/study/NCT08003853
+NCT05498428,"Janssen Research & Development, LLC","[""PHASE2""]",520,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT05498428
+NCT07877194,Summit Therapeutics,"[""PHASE2""]",100,medicalinformation@smmttx.com,https://clinicaltrials.gov/study/NCT07877194
+NCT07872644,"Mercy BioAnalytics, Inc.","[""NA""]",1750,SOARAstudy@mercybio.com,https://clinicaltrials.gov/study/NCT07872644
+NCT07107230,"Janssen Research & Development, LLC","[""PHASE1""]",400,Participate-In-This-Study1@its.jnj.com,https://clinicaltrials.gov/study/NCT07107230
+NCT06801236,Acerand Therapeutics (Hong Kong) Limited,"[""PHASE1""]",88,derek.yang@acerand.com,https://clinicaltrials.gov/study/NCT06801236
+NCT07377487,Boston Scientific Corporation,"[""NA""]",51,satoru.motohashi@bsci.com,https://clinicaltrials.gov/study/NCT07377487
+NCT05927779,"Zhejiang Yangli Pharmaceutical Technology Co., Ltd.","[""PHASE1"", ""PHASE2""]",90,wei.sha@vybio.com,https://clinicaltrials.gov/study/NCT05927779
