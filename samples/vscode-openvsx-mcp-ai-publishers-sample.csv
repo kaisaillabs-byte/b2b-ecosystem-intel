@@ -1,6 +1,6 @@
 display_name,publisher_display_name,registry,installs,publisher_domain,marketplace_url
-Claude Code for VS Code,Anthropic,vscode_marketplace,32792779,https://anthropic.com,https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
-Thunder Client,Thunder Client,vscode_marketplace,7786901,https://www.thunderclient.com,https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client
+Claude Code for VS Code,Anthropic,vscode_marketplace,32794292,https://anthropic.com,https://marketplace.visualstudio.com/items?itemName=anthropic.claude-code
+Thunder Client,Thunder Client,vscode_marketplace,7787048,https://www.thunderclient.com,https://marketplace.visualstudio.com/items?itemName=rangav.vscode-thunder-client
 Cline,Cline,vscode_marketplace,6309210,https://cline.bot,https://marketplace.visualstudio.com/items?itemName=saoudrizwan.claude-dev
 Blackbox Agent - Coding Copilot,BLACKBOXAI,vscode_marketplace,2933597,https://www.blackbox.ai,https://marketplace.visualstudio.com/items?itemName=Blackboxapp.blackboxagent
 Roo Code,Roo Code,vscode_marketplace,2120774,https://roocode.com,https://marketplace.visualstudio.com/items?itemName=RooVeterinaryInc.roo-cline
@@ -16,11 +16,11 @@ Power BI Authoring MCP Server,Microsoft,vscode_marketplace,297190,https://micros
 Altimate Workspaces,altimateai,vscode_marketplace,248421,https://www.altimate.ai,https://marketplace.visualstudio.com/items?itemName=altimateai.vscode-altimate-mcp-server
 "DBCode - SQL & Database Client for Postgres, MySQL, MongoDB & more",DBCode,vscode_marketplace,246900,https://dbcode.io,https://marketplace.visualstudio.com/items?itemName=DBCode.dbcode
 Robot Developer Extensions for URDF,Ranch Hand Robotics LLC,vscode_marketplace,206411,https://ranchhandrobotics.com,https://marketplace.visualstudio.com/items?itemName=Ranch-Hand-Robotics.urdf-editor
-XSLT/XPath for Visual Studio Code,DeltaXignia,vscode_marketplace,145411,https://deltaxignia.com,https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath
+XSLT/XPath for Visual Studio Code,DeltaXignia,vscode_marketplace,145414,https://deltaxignia.com,https://marketplace.visualstudio.com/items?itemName=deltaxml.xslt-xpath
 Context7 MCP Server,Upstash,vscode_marketplace,140658,https://upstash.com,https://marketplace.visualstudio.com/items?itemName=Upstash.context7-mcp
-Zoo Code,Zoo Code Organization,vscode_marketplace,135770,https://zoocode.dev,https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code
-Claude Code for VS Code,Anthropic,openvsx,72332685,,https://open-vsx.org/extension/Anthropic/claude-code
-Cline,saoudrizwan,openvsx,7684661,,https://open-vsx.org/extension/saoudrizwan/claude-dev
-Thunder Client,rangav,openvsx,3267826,,https://open-vsx.org/extension/rangav/vscode-thunder-client
-Roo Code,RooVeterinaryInc,openvsx,2082526,,https://open-vsx.org/extension/RooVeterinaryInc/roo-cline
-Nexrall Code - Agent Coding,NexrallCode,openvsx,1178755,,https://open-vsx.org/extension/NexrallCode/nexrall-code-vscode
+Zoo Code,Zoo Code Organization,vscode_marketplace,135782,https://zoocode.dev,https://marketplace.visualstudio.com/items?itemName=ZooCodeOrganization.zoo-code
+Claude Code for VS Code,Anthropic,openvsx,72340083,,https://open-vsx.org/extension/Anthropic/claude-code
+Cline,saoudrizwan,openvsx,7684795,,https://open-vsx.org/extension/saoudrizwan/claude-dev
+Thunder Client,rangav,openvsx,3267883,,https://open-vsx.org/extension/rangav/vscode-thunder-client
+Roo Code,RooVeterinaryInc,openvsx,2082543,,https://open-vsx.org/extension/RooVeterinaryInc/roo-cline
+Nexrall Code - Agent Coding,NexrallCode,openvsx,1178757,,https://open-vsx.org/extension/NexrallCode/nexrall-code-vscode
